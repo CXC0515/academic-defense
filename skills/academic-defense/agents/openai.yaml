@@ -1,0 +1,4 @@
+interface:
+  display_name: "我的学术答辩"
+  short_description: "从论文证据组织答辩主线，制作和审阅幻灯片、双语讲稿与现场问答"
+  default_prompt: "请用 $academic-defense 结合我的论文和最新批注，以答辩导师的视角审阅 PPT、讲稿和问答。"
